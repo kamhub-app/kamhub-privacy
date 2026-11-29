@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10151e">
+  <meta name="description" content="KamCalc privacy policy: local data, backups, sharing, retention and privacy contact.">
+  <title>KamCalc | Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #10151e; --panel: #192330; --line: #354557;
+      --text: #f1f5f9; --muted: #9eafc1; --mint: #9fe6cf;
+      --gold: #fbc17d;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text);
+      font: 15px/1.52 Roboto, "Segoe UI", system-ui, sans-serif;
+      -webkit-text-size-adjust: 100%; }
+    main { max-width: 920px; margin: 0 auto; padding: 14px 16px 18px; }
+    header { display: flex; align-items: center; justify-content: space-between;
+      gap: 12px; padding: 0 0 10px; }
+    .wordmark { font-size: 27px; font-weight: 650; letter-spacing: -.7px; line-height: 1.12; }
+    .wordmark span { color: var(--mint); }
+    .subtitle { margin: 3px 0 0; color: var(--muted); font-size: 10px;
+      font-weight: 600; letter-spacing: .055em; }
+    .local { flex: none; border: 1px solid #3b5960; border-radius: 10px;
+      padding: 4px 9px; color: var(--mint); background: linear-gradient(#223f44,#1b343b);
+      font-size: 11px; font-weight: 650; letter-spacing: .035em; }
+    .policy-head { background: linear-gradient(180deg,#20384b,#142838 65%,#10202e);
+      border: 1px solid #536e85; border-radius: 14px; padding: 12px 14px;
+      box-shadow: inset 0 0 0 2px #192b3c; margin-bottom: 10px; }
+    h1 { font-size: 23px; line-height: 1.2; margin: 0 0 5px; font-weight: 650; }
+    .date { font-size: 12px; color: var(--gold); margin: 0 0 3px; }
+    .package { font-size: 12px; color: var(--muted); margin: 0; overflow-wrap: anywhere; }
+    .sections { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; align-items: stretch; }
+    section { min-width: 0; background: var(--panel); border: 1px solid var(--line);
+      border-radius: 11px; padding: 10px 12px; }
+    h2 { color: var(--mint); font-size: 15px; font-weight: 650; line-height: 1.35; margin: 0 0 4px; }
+    section p { margin: 0; overflow-wrap: anywhere; }
+    a { color: var(--mint); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; border-radius: 2px; }
+    footer { margin-top: 10px; padding: 8px 0 0; border-top: 1px solid var(--line);
+      color: var(--muted); text-align: center; font-size: 11px; }
+    @media (max-width: 600px) {
+      main { padding: 12px 12px 14px; }
+      .sections { grid-template-columns: 1fr; gap: 6px; }
+      section { padding: 9px 11px; }
+      body { font-size: 14px; line-height: 1.48; }
+      .policy-head { padding: 10px 12px; margin-bottom: 8px; }
+    }
+    @media print {
+      :root { color-scheme: light; --bg: #fff; --panel: #fff; --line: #c4cbd3;
+        --text: #172b3c; --muted: #526476; --mint: #145c49; --gold: #704500; }
+      .policy-head,.local { background: #fff; box-shadow:none; }
+      section { break-inside: avoid; }
+      main { max-width: none; padding: 0; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <div class="wordmark">Kam<span>Calc</span></div>
+        <p class="subtitle">SMART MEMORY CALCULATOR</p>
+      </div>
+      <span class="local">&#9679; LOCAL</span>
+    </header>
+    <div class="policy-head">
+      <h1>Privacy Policy</h1>
+      <p class="date">Updated 29 November 2026</p>
+      <p class="package">Applies to KamCalc (com.kamhub.kamcalc).</p>
+    </div>
+    <div class="sections">
+      <section><h2>Offline calculator</h2><p>KamCalc works offline. This version has no account, advertising, analytics or developer server, and does not transmit data to the developer.</p></section>
+      <section><h2>Data used on your device</h2><p>Calculations, customer names, history, notes, item names and preferences are stored in private app storage for calculator features. Dates entered in the age calculator are processed locally to calculate age.</p></section>
+      <section><h2>Backups and sharing</h2><p>You choose where to export or restore backups and which app receives shared PDF reports. Backup files are not encrypted. Files sent to another app or cloud provider are subject to that provider’s privacy practices. Copying age results uses the device clipboard.</p></section>
+      <section><h2>Storage and security</h2><p>App data is kept in Android’s private app storage. No additional storage permissions are needed; Android’s file picker grants access to files or folders you choose. Protect your device and any exported reports or backups.</p></section>
+      <section><h2>Retention and deletion</h2><p>Saved data stays on your device until deleted, replaced or removed by clearing app storage or uninstalling. Customer and history deletion are available in the app. Item-name memory is retained separately until replaced, evicted or app storage is cleared. Exported files must be deleted separately. Cached PDFs older than 24 hours are cleaned up when a new report is created.</p></section>
+      <section><h2>Privacy contact</h2><p>For questions or deletion assistance, contact the KamCalc developer at <a href="mailto:kaaamhubb@gmail.com">kaaamhubb@gmail.com</a> or through App support on the KamCalc Google Play listing.</p></section>
+    </div>
+    <footer>Offline by design &nbsp;•&nbsp; Your calculations stay on this device</footer>
+  </main>
+</body>
+</html>
